@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:55:47 +0000</lastBuildDate>
-    <item>
-      <title>David Embury's birthday</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/03</link>
-      <description>The author of that seminal work, The Fine Art of Mixing Drinks, David Augustus Embury was born on this day in 1886 in Pine Woods, upstate New York.</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/03</guid>
-      <pubDate>Tue, 03 Nov 2026 02:23:31 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 01:20:41 +0000</lastBuildDate>
     <item>
       <title>National Candy Day</title>
       <link>https://www.diffordsguide.com/on-this-day/november/04</link>
@@ -532,6 +525,13 @@
       <description>Create a new sherry cocktail for the Lustau Sherry Cocktail Competition 2026. Submit your recipe, photo, and inspiration to win prizes</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/competition/1285/lustau-sherry-cocktail-competition</guid>
       <pubDate>Sat, 28 Nov 2026 07:55:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gaming's birthday</title>
+      <link>https://www.diffordsguide.com/on-this-day/november/29</link>
+      <description>Who would have thought three lines and a couple of dots could be so much fun? Pong, the devilishly simple game that kick-started the video game era…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/29</guid>
+      <pubDate>Sun, 29 Nov 2026 01:20:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
