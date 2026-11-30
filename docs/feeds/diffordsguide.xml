@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:20:41 +0000</lastBuildDate>
-    <item>
-      <title>National Candy Day</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/04</link>
-      <description>Although you never need an excuse to eat sweets, there is, of course, a day dedicated to 'candy', and that day is the 4th of November.</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/04</guid>
-      <pubDate>Wed, 04 Nov 2026 00:38:03 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 08:33:12 +0000</lastBuildDate>
     <item>
       <title>Guy Fawkes / Bonfire Night Cocktails</title>
       <link>https://www.diffordsguide.com/on-this-day/november/05</link>
@@ -532,6 +525,13 @@
       <description>Who would have thought three lines and a couple of dots could be so much fun? Pong, the devilishly simple game that kick-started the video game era…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/29</guid>
       <pubDate>Sun, 29 Nov 2026 01:20:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>St Andrew's Day</title>
+      <link>https://www.diffordsguide.com/on-this-day/november/30</link>
+      <description>Today is the day when Scots around the world celebrate their patron saint, St Andrew, who intervened in a memorable battle against the Angles around…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/30</guid>
+      <pubDate>Mon, 30 Nov 2026 08:33:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
