@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:33:12 +0000</lastBuildDate>
-    <item>
-      <title>Guy Fawkes / Bonfire Night Cocktails</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/05</link>
-      <description>Remember, remember the fifth of November&#13;Gunpowder, treason and plot.&#13;I see no reason, why gunpowder treason&#13;Should ever be forgot.</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/05</guid>
-      <pubDate>Thu, 05 Nov 2026 00:55:13 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 02:20:21 +0000</lastBuildDate>
     <item>
       <title>National Nacho Day</title>
       <link>https://www.diffordsguide.com/on-this-day/november/06</link>
@@ -532,6 +525,13 @@
       <description>Today is the day when Scots around the world celebrate their patron saint, St Andrew, who intervened in a memorable battle against the Angles around…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/30</guid>
       <pubDate>Mon, 30 Nov 2026 08:33:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>National Christmas Lights Day</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/01</link>
+      <description>Invented by Thomas Edison in 1880, the electric Christmas light has most of the world in a festive chokehold and its a sure sign that the festive…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/01</guid>
+      <pubDate>Tue, 01 Dec 2026 02:20:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
