@@ -256,6 +256,14 @@
       "title": "The missing map of the sky",
       "url": "https://www.anthropic.com/research/the-missing-map-of-the-sky"
     },
+    "https://www.anthropic.com/research/wellbeing-ai-use": {
+      "category": "Societal Impacts",
+      "first_seen": "2026-12-02T21:39:02.517807+00:00",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "We studied how about 2,000 Claude users\u2019 wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+      "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use"
+    },
     "https://www.anthropic.com/research/what-work-can-robots-do": {
       "category": "Economics",
       "first_seen": "2026-10-13T15:32:52.306070+00:00",

@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:20:21 +0000</lastBuildDate>
-    <item>
-      <title>National Nacho Day</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/06</link>
-      <description>Not a fan of nachos? Then today is nacho lucky day! Yes, today is National Nacho Day, a day dedicated to those delicious fried tortilla chips that we love to smother in chilli, salsa, guacamole, sour cream and heaps of cheese. You'd be mad not to love them.</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/06</guid>
-      <pubDate>Fri, 06 Nov 2026 06:54:30 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 21:39:03 +0000</lastBuildDate>
     <item>
       <title>Chatham Hotel Special</title>
       <link>https://www.diffordsguide.com/cocktails/recipe/579/chatham-hotel-special</link>
@@ -532,6 +525,13 @@
       <description>Invented by Thomas Edison in 1880, the electric Christmas light has most of the world in a festive chokehold and its a sure sign that the festive…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/01</guid>
       <pubDate>Tue, 01 Dec 2026 02:20:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>National Fritters Day</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/02</link>
+      <description>Today is National Fritters Day in the USA, a celebration of those delicious morsels of fruit, vegetables, meat or seafood dipped in batter and fried…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/02</guid>
+      <pubDate>Wed, 02 Dec 2026 21:39:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
