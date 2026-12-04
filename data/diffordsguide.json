@@ -16,6 +16,14 @@
       "title": "Pontberry Martini",
       "url": "https://www.diffordsguide.com/cocktails/recipe/1588/pontberry-martini"
     },
+    "https://www.diffordsguide.com/cocktails/recipe/18976/bamboo": {
+      "category": null,
+      "first_seen": "2026-12-04T23:17:33.895215+00:00",
+      "published": null,
+      "summary": "Discover how to make a Bamboo using Fino sherry, Dry vermouth, Bianco/blanco vermouth, Orange bitters and Aromatic bitters in just 5 easy to follow steps",
+      "title": "Bamboo",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/18976/bamboo"
+    },
     "https://www.diffordsguide.com/cocktails/recipe/2793/cuban-liberal": {
       "category": null,
       "first_seen": "2026-11-20T16:59:30.870722+00:00",
@@ -95,6 +103,14 @@
       "summary": "Discover how to make a Zone Amarillo using Mezcal, Reposado tequila, Vermouth amaro (Pun.), Chartreuse Yellow (+ 2 more) in 6 easy to follow steps",
       "title": "Zone Amarillo",
       "url": "https://www.diffordsguide.com/cocktails/recipe/43079/zone-amarillo"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43116/golden-gate-spritz": {
+      "category": null,
+      "first_seen": "2026-12-04T23:17:33.895215+00:00",
+      "published": null,
+      "summary": "Discover how to make a Golden Gate Spritz using Gentian liqueur, Pink grapefruit juice and Prosecco in 6 easy to follow steps",
+      "title": "Golden Gate Spritz",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43116/golden-gate-spritz"
     },
     "https://www.diffordsguide.com/cocktails/recipe/43117/mango-lassi": {
       "category": null,
@@ -232,38 +248,6 @@
       "title": "Leone Martini",
       "url": "https://www.diffordsguide.com/cocktails/recipe/43304/leone-martini"
     },
-    "https://www.diffordsguide.com/cocktails/recipe/43305/allies": {
-      "category": null,
-      "first_seen": "2026-11-06T15:57:31.944450+00:00",
-      "published": null,
-      "summary": "Discover how to make an Allies using Amontillado sherry, White cr\u00e8me de cacao, Rosso/sweet vermouth (+ 2 more) in just 5 easy to follow steps",
-      "title": "Allies",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/43305/allies"
-    },
-    "https://www.diffordsguide.com/cocktails/recipe/43306/ardsley": {
-      "category": null,
-      "first_seen": "2026-11-06T15:57:31.944450+00:00",
-      "published": null,
-      "summary": "Discover how to make an Ardsley using Amontillado sherry, Rosso/sweet vermouth and Chartreuse Yellow in just 5 easy to follow steps",
-      "title": "Ardsley",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/43306/ardsley"
-    },
-    "https://www.diffordsguide.com/cocktails/recipe/43307/andalusian-pasofino-style": {
-      "category": null,
-      "first_seen": "2026-11-06T15:57:31.944450+00:00",
-      "published": null,
-      "summary": "Discover how to make an Andalusian \u2013 Pasofino-style using Blanco tequila, Fino sherry, Americano bianco (+ 1 more) in just 5 easy to follow steps",
-      "title": "Andalusian \u2013 Pasofino-style",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/43307/andalusian-pasofino-style"
-    },
-    "https://www.diffordsguide.com/cocktails/recipe/43308/andalusian-palomino-style": {
-      "category": null,
-      "first_seen": "2026-11-06T15:57:31.944450+00:00",
-      "published": null,
-      "summary": "Discover how to make an Andalusian \u2013 Palomino-style using Reposado tequila, Amontillado sherry (+ 2 more) in just 5 easy to follow steps",
-      "title": "Andalusian \u2013 Palomino-style",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/43308/andalusian-palomino-style"
-    },
     "https://www.diffordsguide.com/cocktails/recipe/43384/espresso-diablo": {
       "category": null,
       "first_seen": "2026-11-28T00:04:13.239594+00:00",
@@ -271,6 +255,22 @@
       "summary": "Discover how to make an Espresso Diablo using Blanco tequila, Mezcal, Coffee liqueur, Chilli liqueur (+ 2 more) in just 5 easy to follow steps",
       "title": "Espresso Diablo",
       "url": "https://www.diffordsguide.com/cocktails/recipe/43384/espresso-diablo"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43413/havana": {
+      "category": null,
+      "first_seen": "2026-12-04T23:17:33.895215+00:00",
+      "published": null,
+      "summary": "Discover how to make a Havana using Gin, Swedish / arrack punsch, Apricot liqueur and Lemon juice in just 5 easy to follow steps",
+      "title": "Havana",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43413/havana"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43414/poets-dream-by-shawn-lickliter": {
+      "category": null,
+      "first_seen": "2026-12-04T23:17:33.895215+00:00",
+      "published": null,
+      "summary": "Discover how to make a Poets Dream (by Shawn Lickliter) using Gin, Pisco, Dry vermouth, Quince liqueur (+ 2 more) in just 5 easy to follow steps",
+      "title": "Poet's Dream (by Shawn Lickliter)",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43414/poets-dream-by-shawn-lickliter"
     },
     "https://www.diffordsguide.com/cocktails/recipe/43608/thanksgiving-margarita": {
       "category": null,

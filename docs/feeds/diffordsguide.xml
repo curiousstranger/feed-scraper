@@ -7,35 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:09:29 +0000</lastBuildDate>
-    <item>
-      <title>Andalusian – Palomino-style</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/43308/andalusian-palomino-style</link>
-      <description>Discover how to make an Andalusian – Palomino-style using Reposado tequila, Amontillado sherry (+ 2 more) in just 5 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/43308/andalusian-palomino-style</guid>
-      <pubDate>Fri, 06 Nov 2026 15:57:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Andalusian – Pasofino-style</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/43307/andalusian-pasofino-style</link>
-      <description>Discover how to make an Andalusian – Pasofino-style using Blanco tequila, Fino sherry, Americano bianco (+ 1 more) in just 5 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/43307/andalusian-pasofino-style</guid>
-      <pubDate>Fri, 06 Nov 2026 15:57:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ardsley</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/43306/ardsley</link>
-      <description>Discover how to make an Ardsley using Amontillado sherry, Rosso/sweet vermouth and Chartreuse Yellow in just 5 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/43306/ardsley</guid>
-      <pubDate>Fri, 06 Nov 2026 15:57:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Allies</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/43305/allies</link>
-      <description>Discover how to make an Allies using Amontillado sherry, White crème de cacao, Rosso/sweet vermouth (+ 2 more) in just 5 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/43305/allies</guid>
-      <pubDate>Fri, 06 Nov 2026 15:57:31 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 23:17:33 +0000</lastBuildDate>
     <item>
       <title>Leone Martini</title>
       <link>https://www.diffordsguide.com/cocktails/recipe/43304/leone-martini</link>
@@ -532,6 +504,34 @@
       <description>Discover light white rums with a clean, delicate profile. Learn how column distillation, oak ageing, and charcoal filtering shape flavour</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/4553/bws/light-white-rums-aged-and-charcoal-filtered</guid>
       <pubDate>Fri, 04 Dec 2026 01:09:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Poet's Dream (by Shawn Lickliter)</title>
+      <link>https://www.diffordsguide.com/cocktails/recipe/43414/poets-dream-by-shawn-lickliter</link>
+      <description>Discover how to make a Poets Dream (by Shawn Lickliter) using Gin, Pisco, Dry vermouth, Quince liqueur (+ 2 more) in just 5 easy to follow steps</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/43414/poets-dream-by-shawn-lickliter</guid>
+      <pubDate>Fri, 04 Dec 2026 23:17:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bamboo</title>
+      <link>https://www.diffordsguide.com/cocktails/recipe/18976/bamboo</link>
+      <description>Discover how to make a Bamboo using Fino sherry, Dry vermouth, Bianco/blanco vermouth, Orange bitters and Aromatic bitters in just 5 easy to follow steps</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/18976/bamboo</guid>
+      <pubDate>Fri, 04 Dec 2026 23:17:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Havana</title>
+      <link>https://www.diffordsguide.com/cocktails/recipe/43413/havana</link>
+      <description>Discover how to make a Havana using Gin, Swedish / arrack punsch, Apricot liqueur and Lemon juice in just 5 easy to follow steps</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/43413/havana</guid>
+      <pubDate>Fri, 04 Dec 2026 23:17:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Golden Gate Spritz</title>
+      <link>https://www.diffordsguide.com/cocktails/recipe/43116/golden-gate-spritz</link>
+      <description>Discover how to make a Golden Gate Spritz using Gentian liqueur, Pink grapefruit juice and Prosecco in 6 easy to follow steps</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/43116/golden-gate-spritz</guid>
+      <pubDate>Fri, 04 Dec 2026 23:17:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
