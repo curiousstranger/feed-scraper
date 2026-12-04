@@ -16,6 +16,14 @@
       "title": "Illuminating the frontier",
       "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
     },
+    "https://www.anthropic.com/research/2026-midterms": {
+      "category": null,
+      "first_seen": "2026-12-04T01:09:28.259119+00:00",
+      "published": "2026-12-03T00:00:00+00:00",
+      "summary": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "title": "Looking back on the 2026 midterms",
+      "url": "https://www.anthropic.com/research/2026-midterms"
+    },
     "https://www.anthropic.com/research/agents-judgment-calls": {
       "category": "Alignment",
       "first_seen": "2026-11-09T22:20:19.380549+00:00",

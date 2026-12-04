@@ -280,6 +280,14 @@
       "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters\u2019 option to purchase additional shares, and closing of concurrent private placement",
       "url": "https://www.anthropic.com/news/ipo-close"
     },
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+      "category": "Security",
+      "first_seen": "2026-12-04T01:09:27.950714+00:00",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
     "https://www.anthropic.com/news/life-sciences-verification-program": {
       "category": "Announcements",
       "first_seen": "2026-09-17T19:44:36.767988+00:00",
