@@ -392,6 +392,14 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Measuring model capabilities for pacing the frontier</title>
+      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+      <description>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+      <category>Scaling laws</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
       <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
       <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>

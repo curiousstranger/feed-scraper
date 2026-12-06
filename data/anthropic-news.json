@@ -384,6 +384,14 @@
       "title": "Early progress on accelerating drug development with Claude",
       "url": "https://www.anthropic.com/research/early-progress-drug-development"
     },
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+      "category": "Scaling laws",
+      "first_seen": "2026-12-06T22:48:23.940871+00:00",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "Jared Kaplan shares Anthropic\u2019s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
     "https://www.anthropic.com/threat-intelligence-report-september-2026": {
       "category": "Announcements",
       "first_seen": "2026-09-12T22:02:37.996156+00:00",
