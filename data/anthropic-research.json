@@ -256,6 +256,14 @@
       "title": "AI models may be capable of self-replicating without access to a datacenter",
       "url": "https://www.anthropic.com/research/self-replicating-ai"
     },
+    "https://www.anthropic.com/research/social-science-rct": {
+      "category": "Economics",
+      "first_seen": "2026-12-08T02:09:53.723712+00:00",
+      "published": "2026-12-07T00:00:00+00:00",
+      "summary": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn\u2019t submitted or posted more papers.",
+      "title": "Can coding agents accelerate social science?",
+      "url": "https://www.anthropic.com/research/social-science-rct"
+    },
     "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models": {
       "category": "Science",
       "first_seen": "2026-11-09T22:20:19.380549+00:00",

@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:23:07 +0000</lastBuildDate>
-    <item>
-      <title>Gimlet</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/43243/gimlet</link>
-      <description>Discover how to make a Gimlet using Gin, Lime cordial and Chilled water in just 5 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/43243/gimlet</guid>
-      <pubDate>Fri, 06 Nov 2026 15:57:31 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 02:09:54 +0000</lastBuildDate>
     <item>
       <title>John Collins</title>
       <link>https://www.diffordsguide.com/cocktails/recipe/1069/john-collins</link>
@@ -532,6 +525,13 @@
       <description>1969 was quite a year. The world celebrated the first man on the moon; 350,000 fans attended Woodstock; the Beatles gave their last performance on…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/07</guid>
       <pubDate>Mon, 07 Dec 2026 08:23:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>National Brownie Day</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/08</link>
+      <description>Rich, cakey squares of chocolatey deliciousness. The brownie is the baked good that we all love and today, on National Brownie Day, we get to…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/08</guid>
+      <pubDate>Tue, 08 Dec 2026 02:09:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

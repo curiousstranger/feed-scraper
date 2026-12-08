@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Scenarios for our economic future</title>
       <link>https://www.anthropic.com/institute/econ-scenarios</link>
@@ -316,6 +316,14 @@
       <description>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Can coding agents accelerate social science?</title>
+      <link>https://www.anthropic.com/research/social-science-rct</link>
+      <description>We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/social-science-rct</guid>
+      <category>Economics</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
