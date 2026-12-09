@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Scenarios for our economic future</title>
       <link>https://www.anthropic.com/institute/econ-scenarios</link>
@@ -324,6 +324,14 @@
       <guid isPermaLink="false">https://www.anthropic.com/research/social-science-rct</guid>
       <category>Economics</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A new dwarf planet, hidden in public data</title>
+      <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
+      <description>Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</guid>
+      <category>Science</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

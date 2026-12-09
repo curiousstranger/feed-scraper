@@ -1,13 +1,5 @@
 {
   "items": {
-    "https://www.diffordsguide.com/cocktails/recipe/1069/john-collins": {
-      "category": null,
-      "first_seen": "2026-11-06T15:57:31.944450+00:00",
-      "published": null,
-      "summary": "Discover how to make a John Collins using Gin, Lemon juice, Sugar syrup rich (2:1) and Soda water in 6 easy to follow steps",
-      "title": "John Collins",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/1069/john-collins"
-    },
     "https://www.diffordsguide.com/cocktails/recipe/1588/pontberry-martini": {
       "category": null,
       "first_seen": "2026-11-20T16:59:30.870722+00:00",
@@ -407,6 +399,14 @@
       "summary": "Rich, cakey squares of chocolatey deliciousness. The brownie is the baked good that we all love and today, on National Brownie Day, we get to\u2026",
       "title": "National Brownie Day",
       "url": "https://www.diffordsguide.com/on-this-day/december/08"
+    },
+    "https://www.diffordsguide.com/on-this-day/december/09": {
+      "category": null,
+      "first_seen": "2026-12-09T01:53:05.937521+00:00",
+      "published": null,
+      "summary": "Flaky, shortcrust, filo, puff or choux \u2013 theres a pastry for everyone! And not that we ever need an excuse to indulge, but today is National Pastry\u2026",
+      "title": "National Pastry Day",
+      "url": "https://www.diffordsguide.com/on-this-day/december/09"
     },
     "https://www.diffordsguide.com/on-this-day/november/07": {
       "category": null,

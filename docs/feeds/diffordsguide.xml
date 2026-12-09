@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:09:54 +0000</lastBuildDate>
-    <item>
-      <title>John Collins</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/1069/john-collins</link>
-      <description>Discover how to make a John Collins using Gin, Lemon juice, Sugar syrup rich (2:1) and Soda water in 6 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/1069/john-collins</guid>
-      <pubDate>Fri, 06 Nov 2026 15:57:31 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 01:53:05 +0000</lastBuildDate>
     <item>
       <title>Museum of Modern Art's birthday</title>
       <link>https://www.diffordsguide.com/on-this-day/november/07</link>
@@ -532,6 +525,13 @@
       <description>Rich, cakey squares of chocolatey deliciousness. The brownie is the baked good that we all love and today, on National Brownie Day, we get to…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/08</guid>
       <pubDate>Tue, 08 Dec 2026 02:09:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>National Pastry Day</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/09</link>
+      <description>Flaky, shortcrust, filo, puff or choux – theres a pastry for everyone! And not that we ever need an excuse to indulge, but today is National Pastry…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/09</guid>
+      <pubDate>Wed, 09 Dec 2026 01:53:05 +0000</pubDate>
     </item>
   </channel>
 </rss>

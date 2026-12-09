@@ -224,6 +224,14 @@
       "title": "Migrating our Messages API to Rust",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust"
     },
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
+      "category": "Science",
+      "first_seen": "2026-12-09T01:53:05.129897+00:00",
+      "published": "2026-12-08T00:00:00+00:00",
+      "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
+      "title": "A new dwarf planet, hidden in public data",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
     "https://www.anthropic.com/research/project-swap": {
       "category": "Economics",
       "first_seen": "2026-11-09T22:20:19.380549+00:00",
