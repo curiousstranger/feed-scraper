@@ -50,14 +50,66 @@ def test_load_site_configs_rejects_ids_that_are_not_plain_slugs(tmp_path, monkey
     _write_site(tmp_path, "evil.yaml", "../evil")
 
     with pytest.raises(ValueError, match=r"evil\.yaml.*id.*\.\./evil"):
-        run.load_site_configs()
+        run.load_site_config(str(tmp_path / "evil.yaml"))
+    assert run.load_site_configs() == ([], ["evil.yaml"])
 
 
 def test_load_site_configs_accepts_slug_ids(tmp_path, monkeypatch):
     monkeypatch.setattr(run, "SITES_DIR", str(tmp_path))
     _write_site(tmp_path, "ok.yaml", "my-site-2")
 
-    assert [c["id"] for c in run.load_site_configs()] == ["my-site-2"]
+    configs, bad = run.load_site_configs()
+    assert [c["id"] for c in configs] == ["my-site-2"]
+    assert bad == []
+
+
+@pytest.mark.parametrize(
+    "content, message",
+    [
+        ("id: [unclosed\n", "not valid YAML"),
+        ("", "expected a mapping"),
+        ("- just\n- a list\n", "expected a mapping"),
+        ('id: "x"\nlisting_url: https://e.com/\n', "missing required 'name'"),
+        ('id: "x"\nname: x\n', "missing required 'listing_url'"),
+    ],
+)
+def test_load_site_configs_skips_bad_files_and_keeps_the_rest(tmp_path, monkeypatch, caplog, content, message):
+    monkeypatch.setattr(run, "SITES_DIR", str(tmp_path))
+    _write_site(tmp_path, "a-good.yaml", "a-good")
+    (tmp_path / "b-bad.yaml").write_text(content, encoding="utf-8")
+    _write_site(tmp_path, "c-good.yaml", "c-good")
+
+    configs, bad = run.load_site_configs()
+
+    assert [c["id"] for c in configs] == ["a-good", "c-good"]
+    assert bad == ["b-bad.yaml"]
+    assert f"b-bad.yaml: {message}" in caplog.text
+
+
+def test_main_scrapes_every_good_site_but_exits_nonzero_for_a_bad_config(tmp_path, monkeypatch):
+    sites = tmp_path / "sites"
+    sites.mkdir()
+    monkeypatch.setattr(run, "SITES_DIR", str(sites))
+    monkeypatch.setattr(run, "DOCS_DIR", str(tmp_path / "docs"))
+    (tmp_path / "docs").mkdir()
+    _write_site(sites, "a-good.yaml", "a-good")
+    (sites / "b-bad.yaml").write_text("id: [unclosed\n", encoding="utf-8")
+    _write_site(sites, "c-good.yaml", "c-good")
+    scraped = []
+
+    def fake_process(cfg):
+        scraped.append(cfg["id"])
+        return {"id": cfg["id"], "name": cfg["name"], "listing_url": cfg["listing_url"], "count": 0, "new": 0}
+
+    monkeypatch.setattr(run, "process_site", fake_process)
+    monkeypatch.setattr(run.sys, "argv", ["run"])
+
+    with pytest.raises(SystemExit) as exc:
+        run.main()
+
+    assert exc.value.code == 1
+    assert scraped == ["a-good", "c-good"]
+    assert (tmp_path / "docs" / "index.html").exists()
 
 
 def _result(**overrides):
