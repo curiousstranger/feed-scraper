@@ -34,6 +34,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+      scrape_outcome: ${{ steps.scrape.outcome }}
     steps:
       - uses: actions/checkout@v4
 
@@ -42,7 +43,12 @@ jobs:
       - name: Install dependencies
         run: uv sync
 
+      # One site failing (scraper.run exits 1 after trying every site) must
+      # not stop the other sites' updates from being committed and deployed.
+      # The run is still marked failed afterwards, by the report-failure job.
       - name: Run scraper
+        id: scrape
+        continue-on-error: true
         run: uv run python -m scraper.run
 
       - name: Commit updated data & feeds
@@ -80,3 +86,14 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  report-failure:
+    # Runs after the commit and deploy, so a failed site still shows the
+    # whole run as failed without holding back the sites that succeeded.
+    needs: [scrape, deploy]
+    if: always() && needs.scrape.outputs.scrape_outcome == 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::One or more sites failed to scrape; see the 'Run scraper' step of the scrape job."
+          exit 1
