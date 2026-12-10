@@ -1,5 +1,13 @@
 {
   "items": {
+    "https://institute.anthropic.com/your-thoughts-on-ai": {
+      "category": "Societal Impacts",
+      "first_seen": "2026-12-10T17:22:23.076643+00:00",
+      "published": "2026-12-10T00:00:00+00:00",
+      "summary": "In October 2026, we interviewed 490,074 people about what they wanted from AI.",
+      "title": "Your thoughts on AI, 2026",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai"
+    },
     "https://www.anthropic.com/institute/econ-scenarios": {
       "category": "Economics",
       "first_seen": "2026-11-09T22:20:19.380549+00:00",
