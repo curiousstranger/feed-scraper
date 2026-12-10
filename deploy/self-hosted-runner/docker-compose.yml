@@ -1,0 +1,34 @@
+# Self-hosted GitHub Actions runner for the feed scrape. See README.md here.
+#
+# Everything is configured through environment variables: no bind mounts and
+# no host config files, so nothing on the host's file system is exposed to
+# the job.
+#
+# NEVER commit a real token to this file. Put it only in your local copy.
+
+services:
+  feed-scraper-runner:
+    image: myoung34/github-runner:latest
+    container_name: feed-scraper-runner
+    restart: always
+    environment:
+      RUNNER_SCOPE: repo
+      REPO_URL: https://github.com/curiousstranger/feed-scraper
+      # Fine-grained PAT: this repository only, Administration: read and write.
+      # Used to fetch a fresh registration token each time the runner starts.
+      ACCESS_TOKEN: "PASTE-TOKEN-IN-YOUR-LOCAL-COPY-ONLY"
+      RUNNER_NAME_PREFIX: feed-scraper
+      RANDOM_RUNNER_SUFFIX: "true"
+      # update-feeds.yml targets [self-hosted, linux, x64, feed-scraper].
+      LABELS: feed-scraper
+      # One job per registration, then the container restarts clean.
+      EPHEMERAL: "true"
+      RUN_AS_ROOT: "false"
+      RUNNER_WORKDIR: /tmp/runner/work
+      # Fully unset ACCESS_TOKEN (and the other config vars) after registration,
+      # so no job step can read the token. Unverified with RUN_AS_ROOT=false:
+      # if the container won't start or register, remove this line.
+      UNSET_CONFIG_VARS: "true"
+    # Resource limits (about 2 GB memory, 2 CPUs is plenty) are best set here
+    # with mem_limit/cpus, but some container managers reject them in compose
+    # files; set them in the manager's UI instead.

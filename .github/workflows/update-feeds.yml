@@ -31,14 +31,17 @@ concurrency:
 
 jobs:
   scrape:
-    runs-on: ubuntu-latest
+    # Self-hosted runner (deploy/self-hosted-runner/): Patreon blocks
+    # GitHub's hosted-runner IPs. deploy and report-failure only talk to
+    # GitHub, so they stay on hosted runners.
+    runs-on: [self-hosted, linux, x64, feed-scraper]
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
       scrape_outcome: ${{ steps.scrape.outcome }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
-      - uses: astral-sh/setup-uv@v3
+      - uses: astral-sh/setup-uv@caf0cab7a618c569241d31dcd442f54681755d39 # v3.2.4
 
       - name: Install dependencies
         run: uv sync
@@ -66,7 +69,7 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: docs
 
@@ -85,7 +88,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
   report-failure:
     # Runs after the commit and deploy, so a failed site still shows the
