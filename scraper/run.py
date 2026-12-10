@@ -36,20 +36,40 @@ DOCS_FEEDS_DIR = os.path.join(DOCS_DIR, "feeds")
 SITE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 
 
-def load_site_configs(only_id: str | None = None) -> list[dict]:
-    configs = []
-    for path in sorted(glob.glob(os.path.join(SITES_DIR, "*.yaml"))):
+def load_site_config(path: str) -> dict:
+    """Read and check one sites/*.yaml file; raise ValueError naming it if it's unusable."""
+    name = os.path.basename(path)
+    try:
         with open(path, encoding="utf-8") as f:
             cfg = yaml.safe_load(f)
-        if not isinstance(cfg.get("id"), str) or not SITE_ID_RE.match(cfg["id"]):
-            raise ValueError(
-                f"{os.path.basename(path)}: id must match {SITE_ID_RE.pattern}, got {cfg.get('id')!r}"
-            )
-        if only_id and cfg.get("id") != only_id:
-            continue
-        cfg["_path"] = path
-        configs.append(cfg)
-    return configs
+    except yaml.YAMLError as exc:
+        raise ValueError(f"{name}: not valid YAML: {exc}") from exc
+    if not isinstance(cfg, dict):
+        raise ValueError(f"{name}: expected a mapping of settings, got {type(cfg).__name__}")
+    if not isinstance(cfg.get("id"), str) or not SITE_ID_RE.match(cfg["id"]):
+        raise ValueError(f"{name}: id must match {SITE_ID_RE.pattern}, got {cfg.get('id')!r}")
+    # Used for the index entry even on runs where the site itself isn't scraped.
+    for key in ("name", "listing_url"):
+        if not isinstance(cfg.get(key), str) or not cfg[key]:
+            raise ValueError(f"{name}: missing required {key!r}")
+    cfg["_path"] = path
+    return cfg
+
+
+def load_site_configs() -> tuple[list[dict], list[str]]:
+    """Load every sites/*.yaml. Returns (good configs, names of files skipped as unusable).
+
+    A bad file is logged and skipped rather than raised, so one broken config
+    can't stop every other site from being scraped.
+    """
+    configs, bad = [], []
+    for path in sorted(glob.glob(os.path.join(SITES_DIR, "*.yaml"))):
+        try:
+            configs.append(load_site_config(path))
+        except (OSError, ValueError) as exc:
+            log.error("Skipping site config: %s", exc)
+            bad.append(os.path.basename(path))
+    return configs, bad
 
 
 SOURCE_TYPES = ("html", "patreon")
@@ -157,13 +177,14 @@ def write_index(results: list[dict]) -> None:
 
 def main() -> None:
     only_id = sys.argv[1] if len(sys.argv) > 1 else None
-    configs = load_site_configs(only_id)
+    all_configs, bad_files = load_site_configs()
+    configs = [c for c in all_configs if not only_id or c["id"] == only_id]
     if not configs:
-        log.error("No site configs found (looked in %s, filter=%r)", SITES_DIR, only_id)
+        log.error("No usable site configs found (looked in %s, filter=%r)", SITES_DIR, only_id)
         sys.exit(1)
 
     results = []
-    had_error = False
+    had_error = bool(bad_files)
     for cfg in configs:
         try:
             results.append(process_site(cfg))
@@ -173,11 +194,13 @@ def main() -> None:
 
     # Always regenerate the index from whatever sites currently have state,
     # even if this run only targeted one site.
-    all_ids = {c["id"] for c in load_site_configs()}
-    for site_id in all_ids - {r["id"] for r in results}:
+    done_ids = {r["id"] for r in results}
+    for cfg in all_configs:
+        site_id = cfg["id"]
+        if site_id in done_ids:
+            continue
         state_path = os.path.join(DATA_DIR, f"{site_id}.json")
         if os.path.exists(state_path):
-            cfg = next(c for c in load_site_configs() if c["id"] == site_id)
             state = state_mod.load_state(state_path)
             results.append(
                 {
