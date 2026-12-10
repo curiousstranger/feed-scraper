@@ -83,9 +83,7 @@ or `docs/**`, commits `data/` and `docs/` back to `main` if they changed,
 then deploys `docs/` to GitHub Pages in its `deploy` job. This is the only
 place anything gets published from: the Pages source is set to "GitHub
 Actions", not branch-based, so a push to `main` does not publish by itself.
-Scheduled runs with nothing new skip the deploy. Its `scrape` job runs on a
-self-hosted runner (`deploy/self-hosted-runner/`), because Patreon blocks
-GitHub's hosted-runner IPs; `deploy` stays on GitHub's hosted runners.
+Scheduled runs with nothing new skip the deploy.
 
 ## Adding a new site
 

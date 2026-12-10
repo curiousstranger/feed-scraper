@@ -31,10 +31,7 @@ concurrency:
 
 jobs:
   scrape:
-    # Self-hosted runner (deploy/self-hosted-runner/): Patreon blocks
-    # GitHub's hosted-runner IPs. deploy and report-failure only talk to
-    # GitHub, so they stay on hosted runners.
-    runs-on: [self-hosted, linux, x64, feed-scraper]
+    runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
       scrape_outcome: ${{ steps.scrape.outcome }}

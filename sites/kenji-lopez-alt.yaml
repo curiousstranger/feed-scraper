@@ -11,4 +11,10 @@ listing_url: "https://www.patreon.com/kenjilopezalt"
 
 max_items: 100
 
+# Off since 2026-12: Cloudflare answers this scraper's requests with a 403
+# challenge page from GitHub's runners and from a Linux container on a home
+# connection alike. The existing feed stays published. A manual run
+# (python -m scraper.run kenji-lopez-alt) still tries it.
+enabled: false
+
 user_agent: "Mozilla/5.0 (compatible; PersonalSiteRSSBot/1.0; run by a single subscriber for personal use)"

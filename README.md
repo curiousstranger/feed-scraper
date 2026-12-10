@@ -113,6 +113,7 @@ updated feeds back to the repo.
    | `featured_link_selector`, `featured_title_selector`, `featured_date_selector`, `featured_date_format`, `featured_category_selector` | *(optional)* counterparts to the fields above, evaluated inside each featured item |
    | `fetch_detail` | If true (default), fetch each *new* article's own page once to pull a description from its OpenGraph meta tags |
    | `max_items` | How many recent items to retain in the feed/state |
+   | `enabled` | *(optional, any type)* `false` stops scheduled runs scraping the site; its existing feed stays published and listed. Naming the site on the command line still runs it |
 
 4. Test locally before committing:
 

@@ -112,6 +112,44 @@ def test_main_scrapes_every_good_site_but_exits_nonzero_for_a_bad_config(tmp_pat
     assert (tmp_path / "docs" / "index.html").exists()
 
 
+def test_main_skips_disabled_sites_but_keeps_them_in_the_index(tmp_path, monkeypatch):
+    sites = tmp_path / "sites"
+    sites.mkdir()
+    data = tmp_path / "data"
+    data.mkdir()
+    monkeypatch.setattr(run, "SITES_DIR", str(sites))
+    monkeypatch.setattr(run, "DATA_DIR", str(data))
+    monkeypatch.setattr(run, "DOCS_DIR", str(tmp_path / "docs"))
+    (tmp_path / "docs").mkdir()
+    _write_site(sites, "a-on.yaml", "a-on")
+    _write_site(sites, "b-off.yaml", "b-off")
+    with open(sites / "b-off.yaml", "a", encoding="utf-8") as f:
+        f.write("enabled: false\n")
+    (data / "b-off.json").write_text(json.dumps({"items": {}}), encoding="utf-8")
+    scraped = []
+
+    def fake_process(cfg):
+        scraped.append(cfg["id"])
+        return {"id": cfg["id"], "name": cfg["name"], "listing_url": cfg["listing_url"], "count": 0, "new": 0}
+
+    monkeypatch.setattr(run, "process_site", fake_process)
+    monkeypatch.setattr(run.sys, "argv", ["run"])
+    run.main()
+    assert scraped == ["a-on"]
+    assert "b-off" in (tmp_path / "docs" / "index.html").read_text(encoding="utf-8")
+
+    monkeypatch.setattr(run.sys, "argv", ["run", "b-off"])
+    run.main()
+    assert scraped == ["a-on", "b-off"]
+
+
+def test_load_site_config_rejects_non_boolean_enabled(tmp_path):
+    path = tmp_path / "s.yaml"
+    path.write_text("id: s\nname: S\nlisting_url: https://example.com/\nenabled: 'no'\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="enabled must be true or false"):
+        run.load_site_config(str(path))
+
+
 def _result(**overrides):
     r = {
         "id": "site",

@@ -52,6 +52,8 @@ def load_site_config(path: str) -> dict:
     for key in ("name", "listing_url"):
         if not isinstance(cfg.get(key), str) or not cfg[key]:
             raise ValueError(f"{name}: missing required {key!r}")
+    if not isinstance(cfg.get("enabled", True), bool):
+        raise ValueError(f"{name}: enabled must be true or false, got {cfg['enabled']!r}")
     cfg["_path"] = path
     return cfg
 
@@ -178,7 +180,14 @@ def write_index(results: list[dict]) -> None:
 def main() -> None:
     only_id = sys.argv[1] if len(sys.argv) > 1 else None
     all_configs, bad_files = load_site_configs()
-    configs = [c for c in all_configs if not only_id or c["id"] == only_id]
+    if only_id:
+        # Naming a site runs it even if it is disabled, e.g. for a manual run.
+        configs = [c for c in all_configs if c["id"] == only_id]
+    else:
+        configs = [c for c in all_configs if c.get("enabled", True)]
+        for c in all_configs:
+            if not c.get("enabled", True):
+                log.info("Skipping %s: enabled: false", c["id"])
     if not configs:
         log.error("No usable site configs found (looked in %s, filter=%r)", SITES_DIR, only_id)
         sys.exit(1)
