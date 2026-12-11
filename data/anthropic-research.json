@@ -32,6 +32,14 @@
       "title": "Looking back on the 2026 midterms",
       "url": "https://www.anthropic.com/research/2026-midterms"
     },
+    "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
+      "category": "Economics",
+      "first_seen": "2026-12-11T05:55:41.561610+00:00",
+      "published": "2026-12-10T00:00:00+00:00",
+      "summary": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "title": "Understanding the acceleration in AI capabilities",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    },
     "https://www.anthropic.com/research/agents-judgment-calls": {
       "category": "Alignment",
       "first_seen": "2026-11-09T22:20:19.380549+00:00",

@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:30:35 +0000</lastBuildDate>
-    <item>
-      <title>Irish Coffee arrived in America this day</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/10</link>
-      <description>The splendidly named Stanton Delaplane, a columnist for the San Francisco Chronicle, may have won a Pulitzer Prize for Reporting, but his legacy remains that icon of 1960s sophistication, the Irish Coffee.</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/10</guid>
-      <pubDate>Tue, 10 Nov 2026 02:45:46 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 05:55:42 +0000</lastBuildDate>
     <item>
       <title>The first global conflict ended this day</title>
       <link>https://www.diffordsguide.com/on-this-day/november/11</link>
@@ -532,6 +525,13 @@
       <description>Discover how to make an Elf On The Shelf using Blanco tequila, Fino sherry, Elderflower liqueur, Triple sec and Grenadine syrup in 6 easy to follow steps</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/23286/elf-on-the-shelf</guid>
       <pubDate>Thu, 10 Dec 2026 14:30:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>National App Day</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/11</link>
+      <description>As there is now an app for everything (our website is designed to resemble an app on your phone), why not celebrate their revolutionary effect on our…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/11</guid>
+      <pubDate>Fri, 11 Dec 2026 05:55:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
