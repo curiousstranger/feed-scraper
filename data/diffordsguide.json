@@ -1,5 +1,13 @@
 {
   "items": {
+    "https://www.diffordsguide.com/cocktails/recipe/1046/jaffa-cake": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover how to make a Jaffa Cake using Orange vodka, Orange Cura\u00e7ao, Brown/dark cacao liqueur, Orange juice (+ 3 more) in just 5 easy to follow steps",
+      "title": "Jaffa Cake",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1046/jaffa-cake"
+    },
     "https://www.diffordsguide.com/cocktails/recipe/1588/pontberry-martini": {
       "category": null,
       "first_seen": "2026-11-20T16:59:30.870722+00:00",
@@ -72,22 +80,6 @@
       "title": "El Rey Daiquiri",
       "url": "https://www.diffordsguide.com/cocktails/recipe/42754/el-rey-daiquiri"
     },
-    "https://www.diffordsguide.com/cocktails/recipe/42923/the-hummingbird": {
-      "category": null,
-      "first_seen": "2026-11-13T19:52:51.020813+00:00",
-      "published": null,
-      "summary": "Discover how to make a The Hummingbird using Blanco tequila, Cherry brandy, Lemon juice, Sugar syrup rich (2:1) (+ 2 more) in 6 easy to follow steps",
-      "title": "The Hummingbird",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/42923/the-hummingbird"
-    },
-    "https://www.diffordsguide.com/cocktails/recipe/42997/summer-rain": {
-      "category": null,
-      "first_seen": "2026-11-13T19:52:51.020813+00:00",
-      "published": null,
-      "summary": "Discover how to make a Summer Rain using Cucumber (fresh), Gin, Amaro (e.g. Montenegro), Lime juice, Ginger syrup (+ 2 more) in 6 easy to follow steps",
-      "title": "Summer Rain",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/42997/summer-rain"
-    },
     "https://www.diffordsguide.com/cocktails/recipe/42998/suburban-gimlet": {
       "category": null,
       "first_seen": "2026-11-28T00:04:13.239594+00:00",
@@ -111,46 +103,6 @@
       "summary": "Discover how to make a Golden Gate Spritz using Gentian liqueur, Pink grapefruit juice and Prosecco in 6 easy to follow steps",
       "title": "Golden Gate Spritz",
       "url": "https://www.diffordsguide.com/cocktails/recipe/43116/golden-gate-spritz"
-    },
-    "https://www.diffordsguide.com/cocktails/recipe/43117/mango-lassi": {
-      "category": null,
-      "first_seen": "2026-11-13T19:52:51.020813+00:00",
-      "published": null,
-      "summary": "Discover how to make a Mango Lassi using Vodka, Mango liqueur and Yoghurt liqueur in just 5 easy to follow steps",
-      "title": "Mango Lassi",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/43117/mango-lassi"
-    },
-    "https://www.diffordsguide.com/cocktails/recipe/43185/ferrari": {
-      "category": null,
-      "first_seen": "2026-11-13T19:52:51.020813+00:00",
-      "published": null,
-      "summary": "Discover how to make a Ferrari using Red bitter liqueur and Fernet liqueur in just 5 easy to follow steps",
-      "title": "Ferrari",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/43185/ferrari"
-    },
-    "https://www.diffordsguide.com/cocktails/recipe/43186/ferrari-shakerato": {
-      "category": null,
-      "first_seen": "2026-11-13T19:52:51.020813+00:00",
-      "published": null,
-      "summary": "Discover how to make a Ferrari Shakerato using Red bitter liqueur and Fernet liqueur in just 5 easy to follow steps",
-      "title": "Ferrari Shakerato",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/43186/ferrari-shakerato"
-    },
-    "https://www.diffordsguide.com/cocktails/recipe/43187/pineau-fizz": {
-      "category": null,
-      "first_seen": "2026-11-13T19:52:51.020813+00:00",
-      "published": null,
-      "summary": "Discover how to make a Pineau Fizz using Pineau des Charentes, Lemon juice, Sugar syrup rich (2:1) and Soda water in 6 easy to follow steps",
-      "title": "Pineau Fizz",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/43187/pineau-fizz"
-    },
-    "https://www.diffordsguide.com/cocktails/recipe/43188/negra-negroni": {
-      "category": null,
-      "first_seen": "2026-11-13T19:52:51.020813+00:00",
-      "published": null,
-      "summary": "Discover how to make a Negra Negroni using Mezcal, Ferro China and Rosso/sweet vermouth in just 5 easy to follow steps",
-      "title": "Negra Negroni",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/43188/negra-negroni"
     },
     "https://www.diffordsguide.com/cocktails/recipe/43188/nero-negroni": {
       "category": null,
@@ -248,6 +200,14 @@
       "title": "Vice City Daiquiri",
       "url": "https://www.diffordsguide.com/cocktails/recipe/43611/vice-city-daiquiri"
     },
+    "https://www.diffordsguide.com/cocktails/recipe/43613/prohibition": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover how to make a Prohibition using Gin, Blanc quinquina/kina, Apricot liqueur, Orange juice and Orange bitters in just 5 easy to follow steps",
+      "title": "Prohibition",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43613/prohibition"
+    },
     "https://www.diffordsguide.com/cocktails/recipe/43624/gingerbread-espresso-martini": {
       "category": null,
       "first_seen": "2026-11-20T16:59:30.870722+00:00",
@@ -271,6 +231,70 @@
       "summary": "Discover how to make a Guava Margarita using Blanco tequila, Guava Liqueur, Lime juice, Agave syrup and Saline solution 4:1 in just 5 easy to follow steps",
       "title": "Guava Margarita",
       "url": "https://www.diffordsguide.com/cocktails/recipe/43626/guava-margarita"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43627/what-a-pal-guava": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover how to make a What a Pal-guava using Cacha\u00e7a (unaged), Reposado tequila, Guava Liqueur (+ 3 more) in 6 easy to follow steps",
+      "title": "What a Pal-guava",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43627/what-a-pal-guava"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43683/wild-strawberry-negroni": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover how to make a Wild Strawberry Negroni using Gin, Chamberyzette aperitif, Bitter bianco liqueur and Orange-red aperitivo in 6 easy to follow steps",
+      "title": "Wild Strawberry Negroni",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43683/wild-strawberry-negroni"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43807/gingerbread-whisky-sour": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover how to make a Gingerbread Whisky Sour using Scotch whisky, Peated malt whisky, Lemon juice (+ 4 more) in 7 easy to follow steps",
+      "title": "Gingerbread Whisky Sour",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43807/gingerbread-whisky-sour"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43808/gingerbread-sour-mocktail": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover how to make a Gingerbread Sour Mocktail using Non-alc gin alternative, Lime juice, Gingerbread sugar syrup (+ 2 more) in 7 easy to follow steps",
+      "title": "Gingerbread Sour Mocktail",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43808/gingerbread-sour-mocktail"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43810/sugar-cookie-martini": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover how to make a Sugar Cookie Martini using Vanilla vodka, Coffee cream liqueur, Milk (whole/full 3-4% fat) (+ 2 more) in 6 easy to follow steps",
+      "title": "Sugar Cookie Martini",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43810/sugar-cookie-martini"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43811/pal0ma": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover how to make a Pal0%ma using Non-alcoholic mezcal, Lime juice and Pink grapefruit soda in just 5 easy to follow steps",
+      "title": "Pal0%ma",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43811/pal0ma"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43820/hot-sauce-margarita": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover how to make a Hot Sauce Margarita using Blanco tequila, Triple sec, Lime juice, Agave syrup (+ 3 more) in 6 easy to follow steps",
+      "title": "Hot Sauce Margarita",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43820/hot-sauce-margarita"
+    },
+    "https://www.diffordsguide.com/cocktails/recipe/43829/creamy-vanilla-espresso-martini": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover how to make a Creamy Vanilla Espresso Martini using Coffee cream liqueur, Vanilla vodka (+ 3 more) in just 5 easy to follow steps",
+      "title": "Creamy Vanilla Espresso Martini",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/43829/creamy-vanilla-espresso-martini"
     },
     "https://www.diffordsguide.com/cocktails/recipe/43854/spicy-margarita": {
       "category": null,
@@ -360,6 +384,14 @@
       "title": "How to make a clarified Vodka Milk Punch base",
       "url": "https://www.diffordsguide.com/encyclopedia/4561/cocktails/how-to-make-a-clarified-vodka-milk-punch-base"
     },
+    "https://www.diffordsguide.com/encyclopedia/79/cocktails/20-best-christmas-cocktails": {
+      "category": null,
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
+      "published": null,
+      "summary": "Discover 20 best Christmas cocktails, from Eggnog-inspired classics to Snowball and Negroni riffs. Rich, spiced, and party-ready recipes",
+      "title": "20 best Christmas cocktails",
+      "url": "https://www.diffordsguide.com/encyclopedia/79/cocktails/20-best-christmas-cocktails"
+    },
     "https://www.diffordsguide.com/on-this-day/december/01": {
       "category": null,
       "first_seen": "2026-12-01T02:20:21.395276+00:00",
@@ -440,45 +472,13 @@
       "title": "National App Day",
       "url": "https://www.diffordsguide.com/on-this-day/december/11"
     },
-    "https://www.diffordsguide.com/on-this-day/november/11": {
+    "https://www.diffordsguide.com/on-this-day/december/12": {
       "category": null,
-      "first_seen": "2026-11-11T06:33:49.674782+00:00",
+      "first_seen": "2026-12-12T01:34:36.441556+00:00",
       "published": null,
-      "summary": "Today is Veterans Day in the US, Remembrance Day across the Commonwealth, and Armistice Day in the UK, France and Belgium \u2013 a solemn occasion when we remember the men and women who fell during World War I, as well as those who have served or lost their lives in wars since then.",
-      "title": "The first global conflict ended this day",
-      "url": "https://www.diffordsguide.com/on-this-day/november/11"
-    },
-    "https://www.diffordsguide.com/on-this-day/november/12": {
-      "category": null,
-      "first_seen": "2026-11-12T07:17:52.272124+00:00",
-      "published": null,
-      "summary": "Tomatini Day, which celebrates the La Petite Maison Restaurant and Bar chain's signature cocktail, is held annually on November 12. The day marks the start of a week of events celebrating the savoury cocktail across their global locations.",
-      "title": "World Tomatini Day",
-      "url": "https://www.diffordsguide.com/on-this-day/november/12"
-    },
-    "https://www.diffordsguide.com/on-this-day/november/13": {
-      "category": null,
-      "first_seen": "2026-11-13T01:08:25.057539+00:00",
-      "published": null,
-      "summary": "Amelia Earheart once said that A single act of kindness throws out roots in all directions, and were keeping that at the forefront this 13th\u2026",
-      "title": "World Kindness Day",
-      "url": "https://www.diffordsguide.com/on-this-day/november/13"
-    },
-    "https://www.diffordsguide.com/on-this-day/november/14": {
-      "category": null,
-      "first_seen": "2026-11-14T00:54:41.935267+00:00",
-      "published": null,
-      "summary": "In a bit of a pickle? Perfect, because today is National Pickle Day. Celebrated annually on 14th November, this is yet another calendar day that\u2026",
-      "title": "National Pickle Day",
-      "url": "https://www.diffordsguide.com/on-this-day/november/14"
-    },
-    "https://www.diffordsguide.com/on-this-day/november/15": {
-      "category": null,
-      "first_seen": "2026-11-15T06:41:04.789932+00:00",
-      "published": null,
-      "summary": "On this day in 1492, the famous Explorer of the New World, Christopher Columbus, made the first recorded reference to tobacco",
-      "title": "Tobacco was recorded for the first time",
-      "url": "https://www.diffordsguide.com/on-this-day/november/15"
+      "summary": "Another national day of the festive variety, today celebrates the red and green, leafy Poinsettia, which can be found in abundance during the\u2026",
+      "title": "National Poinsettia Day",
+      "url": "https://www.diffordsguide.com/on-this-day/december/12"
     },
     "https://www.diffordsguide.com/on-this-day/november/16": {
       "category": null,
