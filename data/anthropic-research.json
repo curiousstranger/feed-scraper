@@ -24,6 +24,14 @@
       "title": "Illuminating the frontier",
       "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
     },
+    "https://www.anthropic.com/institute/scaling-agents": {
+      "category": null,
+      "first_seen": "2026-12-15T19:35:56.008819+00:00",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.",
+      "title": "Evidence from scaling agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
     "https://www.anthropic.com/research/2026-midterms": {
       "category": null,
       "first_seen": "2026-12-04T01:09:28.259119+00:00",
@@ -167,6 +175,22 @@
       "summary": "The decades-old mystery of the origins of one of the most popular cryptographic standards has been explained.",
       "title": "Claude reveals ECDSA curve origins",
       "url": "https://www.anthropic.com/research/ecdsa-curve-origins"
+    },
+    "https://www.anthropic.com/research/economic-index-data-release-december-2026": {
+      "category": "Economics",
+      "first_seen": "2026-12-15T19:35:56.008819+00:00",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "We\u2019re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+      "title": "Anthropic Economic Index data release: December 2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+    },
+    "https://www.anthropic.com/research/economic-index-december-2026-report": {
+      "category": "Economics",
+      "first_seen": "2026-12-15T19:35:56.008819+00:00",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn\u2019t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
     },
     "https://www.anthropic.com/research/employment-at-anthropic": {
       "category": "Economics",
