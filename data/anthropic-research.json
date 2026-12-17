@@ -8,6 +8,14 @@
       "title": "Your thoughts on AI, 2026",
       "url": "https://institute.anthropic.com/your-thoughts-on-ai"
     },
+    "https://www.anthropic.com/conjectures": {
+      "category": "Science",
+      "first_seen": "2026-12-17T20:36:22.760488+00:00",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures"
+    },
     "https://www.anthropic.com/institute/econ-scenarios": {
       "category": "Economics",
       "first_seen": "2026-11-09T22:20:19.380549+00:00",

@@ -40,6 +40,14 @@
       "title": "Introducing Claude Sonnet 5.5",
       "url": "https://www.anthropic.com/claude-sonnet-5-5"
     },
+    "https://www.anthropic.com/conjectures": {
+      "category": null,
+      "first_seen": "2026-12-17T20:36:22.472021+00:00",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures"
+    },
     "https://www.anthropic.com/features/claude-on-mars": {
       "category": "Features",
       "first_seen": "2026-11-09T22:35:07.317009+00:00",

@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Scenarios for our economic future</title>
       <link>https://www.anthropic.com/institute/econ-scenarios</link>
@@ -379,6 +379,14 @@
       <description>Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.</description>
       <guid isPermaLink="false">https://www.anthropic.com/institute/scaling-agents</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Claude Conjectures</title>
+      <link>https://www.anthropic.com/conjectures</link>
+      <description>An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/conjectures</guid>
+      <category>Science</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
