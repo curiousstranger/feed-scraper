@@ -7,21 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:08:46 +0000</lastBuildDate>
-    <item>
-      <title>World Gibson Martini Day</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/20</link>
-      <description>Marian Beke, founder of The Gibson Bar in London (sadly now shuttered) and more happily The Gibson Bar in Berlin which opened in October 2024…</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/20</guid>
-      <pubDate>Fri, 20 Nov 2026 07:23:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>20 best cocktails for Thanksgiving and the holidays</title>
-      <link>https://www.diffordsguide.com/encyclopedia/1062/cocktails/20-best-cocktails-for-thanksgiving-and-the-holidays</link>
-      <description>Thanksgiving cocktails for a turkey dinner, from Appletini Sour Apple Martini to Egg Nog. Explore 20 festive cocktail recipes</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/1062/cocktails/20-best-cocktails-for-thanksgiving-and-the-holidays</guid>
-      <pubDate>Fri, 20 Nov 2026 16:59:30 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 05:59:11 +0000</lastBuildDate>
     <item>
       <title>Fizz</title>
       <link>https://www.diffordsguide.com/cocktails/recipe/754/fizz</link>
@@ -532,6 +518,20 @@
       <description>Lime cordial is a concentrated lime-flavoured sugar syrup with sharp citric acidity. Typically made with lime juice, sugar and water, with lime zest oil, citric...</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/4564/cocktails/lime-cordial-and-lime-cordial-in-cocktails</guid>
       <pubDate>Wed, 16 Dec 2026 21:08:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>The aeroplane's birthday</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/17</link>
+      <description>For seven years the Wright brothers had been experimenting with flight from their bicycle shop in Ohio when Orville Wright took to the skies on this…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/17</guid>
+      <pubDate>Thu, 17 Dec 2026 05:59:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Olmeca Altos Tequila</title>
+      <link>https://www.diffordsguide.com/producer/1306/olmeca-altos-tequila</link>
+      <description>Discover the Olmeca Altos Tequila story, from Seagram and Patrón demand to Destilería Colonial de Jalisco, then the 2009 launch</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/producer/1306/olmeca-altos-tequila</guid>
+      <pubDate>Thu, 17 Dec 2026 05:59:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
