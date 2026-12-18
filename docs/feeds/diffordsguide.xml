@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:59:11 +0000</lastBuildDate>
-    <item>
-      <title>Fizz</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/754/fizz</link>
-      <description>Discover how to make a Fizz using Spirit, Citrus juice, Sugar syrup rich (2:1) and Soda water in 6 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/754/fizz</guid>
-      <pubDate>Fri, 20 Nov 2026 16:59:30 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 05:29:57 +0000</lastBuildDate>
     <item>
       <title>Guava Margarita</title>
       <link>https://www.diffordsguide.com/cocktails/recipe/43626/guava-margarita</link>
@@ -532,6 +525,13 @@
       <description>For seven years the Wright brothers had been experimenting with flight from their bicycle shop in Ohio when Orville Wright took to the skies on this…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/17</guid>
       <pubDate>Thu, 17 Dec 2026 05:59:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bake Cookies Day</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/18</link>
+      <description>The word cookie evolved from the Swedish word koekje, but cookies originated in Persia during the seventh century as more of a shortcake. America…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/18</guid>
+      <pubDate>Fri, 18 Dec 2026 05:29:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
