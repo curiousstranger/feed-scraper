@@ -381,6 +381,13 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Progress on FlashProve: New features and improved efficiency</title>
+      <link>https://www.anthropic.com/research/progress-on-flashprove</link>
+      <description>FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/progress-on-flashprove</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Introducing Claude Conjectures</title>
       <link>https://www.anthropic.com/conjectures</link>
       <description>An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.</description>

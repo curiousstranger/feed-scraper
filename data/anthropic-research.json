@@ -288,6 +288,14 @@
       "title": "A new dwarf planet, hidden in public data",
       "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
     },
+    "https://www.anthropic.com/research/progress-on-flashprove": {
+      "category": null,
+      "first_seen": "2026-12-18T20:34:05.559943+00:00",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove"
+    },
     "https://www.anthropic.com/research/project-swap": {
       "category": "Economics",
       "first_seen": "2026-11-09T22:20:19.380549+00:00",
