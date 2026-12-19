@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:21:12 +0000</lastBuildDate>
-    <item>
-      <title>Greenpoint</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/3635/greenpoint</link>
-      <description>Discover how to make a Greenpoint using Rye whiskey 50% abv, Chartreuse Yellow, Rosso/sweet vermouth (+ 2 more) in just 5 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/3635/greenpoint</guid>
-      <pubDate>Fri, 20 Nov 2026 16:59:30 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 14:15:25 +0000</lastBuildDate>
     <item>
       <title>Gingerbread Old Fashioned No. 2</title>
       <link>https://www.diffordsguide.com/cocktails/recipe/29989/gingerbread-old-fashioned-no-2</link>
@@ -532,6 +525,13 @@
       <description>Whether you opt for a real Christmas tree or prefer not to vacuum up needles and go for an artificial one instead, an evergreen is something you…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/19</guid>
       <pubDate>Sat, 19 Dec 2026 05:21:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Demi-sec (medium sweet) Champagne</title>
+      <link>https://www.diffordsguide.com/encyclopedia/4571/bws/demi-sec-medium-sweet-champagne</link>
+      <description>Sugar content: 32–50 grams per litre</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/4571/bws/demi-sec-medium-sweet-champagne</guid>
+      <pubDate>Sat, 19 Dec 2026 14:15:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
