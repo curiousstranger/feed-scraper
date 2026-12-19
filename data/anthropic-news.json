@@ -248,6 +248,14 @@
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa"
     },
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+      "category": null,
+      "first_seen": "2026-12-19T05:21:11.263924+00:00",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
     "https://www.anthropic.com/news/expanding-support-for-scientists": {
       "category": "Announcements",
       "first_seen": "2026-09-12T20:12:32.717000+00:00",
