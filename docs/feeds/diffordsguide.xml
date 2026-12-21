@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:10:58 +0000</lastBuildDate>
-    <item>
-      <title>Cuban Liberal</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/2793/cuban-liberal</link>
-      <description>Discover how to make a Cuban Liberal using Light gold rum 1-3yo, Rosso/sweet vermouth and Amer Picon in just 5 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/2793/cuban-liberal</guid>
-      <pubDate>Fri, 20 Nov 2026 16:59:30 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 05:47:37 +0000</lastBuildDate>
     <item>
       <title>Pontberry Martini</title>
       <link>https://www.diffordsguide.com/cocktails/recipe/1588/pontberry-martini</link>
@@ -532,6 +525,13 @@
       <description>In 1803, the United States, then a new nation confined to the eastern seaboard of a largely unknown continent, concluded the biggest property deal in…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/20</guid>
       <pubDate>Sun, 20 Dec 2026 05:10:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>The shortest or Longest day</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/21</link>
+      <description>Depending on whether you are reading this in the Northern or Southern Hemispheres, you are about to endure the shortest day or enjoy the longest day…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/21</guid>
+      <pubDate>Mon, 21 Dec 2026 05:47:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
