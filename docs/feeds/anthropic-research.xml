@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Scenarios for our economic future</title>
       <link>https://www.anthropic.com/institute/econ-scenarios</link>
@@ -394,6 +394,14 @@
       <guid isPermaLink="false">https://www.anthropic.com/conjectures</guid>
       <category>Science</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sharing our current approach to aligning Claude</title>
+      <link>https://www.anthropic.com/research/aligning-claude</link>
+      <description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/aligning-claude</guid>
+      <category>Alignment</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

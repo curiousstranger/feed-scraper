@@ -72,6 +72,14 @@
       "title": "The AI expectations gap",
       "url": "https://www.anthropic.com/research/ai-expectations-gap"
     },
+    "https://www.anthropic.com/research/aligning-claude": {
+      "category": "Alignment",
+      "first_seen": "2026-12-21T17:57:09.329909+00:00",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "We\u2019re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude"
+    },
     "https://www.anthropic.com/research/alignment-assessment-ukaisi": {
       "category": "Alignment",
       "first_seen": "2026-11-09T22:20:19.380549+00:00",
