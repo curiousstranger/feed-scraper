@@ -450,6 +450,28 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Sharing our current approach to aligning Claude</title>
+      <link>https://www.anthropic.com/research/aligning-claude</link>
+      <description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/aligning-claude</guid>
+      <category>Alignment</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <description>More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+      <description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Updating Claude’s constitution</title>
       <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
       <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>

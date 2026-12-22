@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:47:37 +0000</lastBuildDate>
-    <item>
-      <title>Pontberry Martini</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/1588/pontberry-martini</link>
-      <description>Discover how to make a Pontberry Martini using Vodka, Dry vermouth, Blackberry liqueur and Cranberry juice in just 5 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/1588/pontberry-martini</guid>
-      <pubDate>Fri, 20 Nov 2026 16:59:30 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 02:10:56 +0000</lastBuildDate>
     <item>
       <title>Gingerbread Cookie Day</title>
       <link>https://www.diffordsguide.com/on-this-day/november/21</link>
@@ -532,6 +525,13 @@
       <description>Depending on whether you are reading this in the Northern or Southern Hemispheres, you are about to endure the shortest day or enjoy the longest day…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/21</guid>
       <pubDate>Mon, 21 Dec 2026 05:47:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lincoln Tunnel's Birthday</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/22</link>
+      <description>Named after Abraham Lincoln, the original bore, the Centre Tube, of the Lincoln tunnel opened this day in 1937. Approximately 1½ miles / 2.4 km long…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/22</guid>
+      <pubDate>Tue, 22 Dec 2026 02:10:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

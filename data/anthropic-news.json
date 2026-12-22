@@ -32,6 +32,14 @@
       "title": "Introducing Claude Opus 5.5",
       "url": "https://www.anthropic.com/claude-opus-5-5"
     },
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+      "category": null,
+      "first_seen": "2026-12-22T02:10:55.384379+00:00",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
     "https://www.anthropic.com/claude-sonnet-5-5": {
       "category": "Announcements",
       "first_seen": "2026-10-04T16:40:02.832624+00:00",
@@ -352,6 +360,14 @@
       "title": "Open call for guest investigators in the life sciences",
       "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"
     },
+    "https://www.anthropic.com/news/piloting-a-speed-limit": {
+      "category": null,
+      "first_seen": "2026-12-22T02:10:55.384379+00:00",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
     "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
       "category": null,
       "first_seen": "2026-12-16T09:12:46.014541+00:00",
@@ -431,6 +447,14 @@
       "summary": "Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users\u2019 wellbeing.",
       "title": "Funding better evaluations of AI\u2019s impact on wellbeing",
       "url": "https://www.anthropic.com/news/wellbeing-research-grants"
+    },
+    "https://www.anthropic.com/research/aligning-claude": {
+      "category": "Alignment",
+      "first_seen": "2026-12-22T02:10:55.384379+00:00",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "We\u2019re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude"
     },
     "https://www.anthropic.com/research/early-progress-drug-development": {
       "category": "Science",
