@@ -7,28 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:26:36 +0000</lastBuildDate>
-    <item>
-      <title>National Espresso Day</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/23</link>
-      <description>Essentially a shot of get up and go, the espresso is a firm favourite amongst coffee drinkers and goes incredibly well in a cocktail</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/23</guid>
-      <pubDate>Mon, 23 Nov 2026 00:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>National Sardines Day</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/24</link>
-      <description>Theyre small, smelly, and generally found tinned or canned, but National Sardines Day is here to change your opinions on these surprisingly…</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/24</guid>
-      <pubDate>Tue, 24 Nov 2026 02:55:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Maize Day</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/25</link>
-      <description>Maize, or corn, is a cereal grain that was first domesticated by the indigenous peoples of southern Mexico about ten thousand years ago. Enjoyed…</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/25</guid>
-      <pubDate>Wed, 25 Nov 2026 00:49:06 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 18:50:00 +0000</lastBuildDate>
     <item>
       <title>Lemon juice and how to squeeze lemons</title>
       <link>https://www.diffordsguide.com/encyclopedia/4540/cocktails/lemon-juice-and-how-to-squeeze-lemons</link>
@@ -532,6 +511,27 @@
       <description>Today is, of course, Christmas Eve and its also, rather splendidly, the anniversary of the first time men orbited the moon</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/24</guid>
       <pubDate>Thu, 24 Dec 2026 00:26:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tom &amp; Jerry (serves 6)</title>
+      <link>https://www.diffordsguide.com/cocktails/recipe/1971/tom-and-jerry-serves-6</link>
+      <description>Discover how to make a Tom and Jerry (serves 6) using Egg white, Egg yolk, Superfine/caster sugar (+ 7 more) in 8 easy to follow steps</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/1971/tom-and-jerry-serves-6</guid>
+      <pubDate>Thu, 24 Dec 2026 18:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>20 best Champagne Cocktails</title>
+      <link>https://www.diffordsguide.com/encyclopedia/1192/cocktails/20-best-champagne-cocktails</link>
+      <description>Discover 20 champagne cocktails, from the Champagne Cocktail and French 75 to Old Cuban and Royal Mojito. Recipes celebrate sparkling wine</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/1192/cocktails/20-best-champagne-cocktails</guid>
+      <pubDate>Thu, 24 Dec 2026 18:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The 12 cocktails of Christmas Day</title>
+      <link>https://www.diffordsguide.com/encyclopedia/1956/cocktails/the-12-cocktails-of-christmas-day</link>
+      <description>Christmas Day calls for 12 cocktail ideas, from Breakfast Martini and Espresso Martini to Negroni, Old-Fashioned and Midnight Stinger</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/1956/cocktails/the-12-cocktails-of-christmas-day</guid>
+      <pubDate>Thu, 24 Dec 2026 18:50:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
