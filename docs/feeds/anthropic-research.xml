@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Scenarios for our economic future</title>
       <link>https://www.anthropic.com/institute/econ-scenarios</link>
@@ -417,6 +417,14 @@
       <guid isPermaLink="false">https://www.anthropic.com/research/will-claude-discover-dark-matter</guid>
       <category>Science</category>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tools for building a golden library for all of mathematics</title>
+      <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+      <description>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/tools-for-a-golden-library</guid>
+      <category>Science</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

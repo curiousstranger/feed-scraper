@@ -368,6 +368,14 @@
       "title": "The missing map of the sky",
       "url": "https://www.anthropic.com/research/the-missing-map-of-the-sky"
     },
+    "https://www.anthropic.com/research/tools-for-a-golden-library": {
+      "category": "Science",
+      "first_seen": "2026-12-24T00:26:35.305235+00:00",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+      "title": "Tools for building a golden library for all of mathematics",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+    },
     "https://www.anthropic.com/research/wellbeing-ai-use": {
       "category": "Societal Impacts",
       "first_seen": "2026-12-02T21:39:02.517807+00:00",

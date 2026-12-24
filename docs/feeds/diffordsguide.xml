@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:31:13 +0000</lastBuildDate>
-    <item>
-      <title>National Cranberry Relish Day</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/22</link>
-      <description>Just in time for Thanksgiving , National Cranberry Relish Day has arrived, and boy, are we thankful for it</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/22</guid>
-      <pubDate>Sun, 22 Nov 2026 06:57:18 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 00:26:36 +0000</lastBuildDate>
     <item>
       <title>National Espresso Day</title>
       <link>https://www.diffordsguide.com/on-this-day/november/23</link>
@@ -532,6 +525,13 @@
       <description>For anyone who is fed up with Christmas or irreligious enough to eschew Hanukkah but keen to throw a party, Festivus provides the answer to the…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/23</guid>
       <pubDate>Wed, 23 Dec 2026 00:31:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Christmas Eve</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/24</link>
+      <description>Today is, of course, Christmas Eve and its also, rather splendidly, the anniversary of the first time men orbited the moon</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:26:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
