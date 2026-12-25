@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:50:00 +0000</lastBuildDate>
-    <item>
-      <title>Lemon juice and how to squeeze lemons</title>
-      <link>https://www.diffordsguide.com/encyclopedia/4540/cocktails/lemon-juice-and-how-to-squeeze-lemons</link>
-      <description>Freshly squeezed lemon juice is one of the most-used cocktail ingredients, imparting bright, refreshing acidity and a distinctive citrus fragrance with sourness...</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/4540/cocktails/lemon-juice-and-how-to-squeeze-lemons</guid>
-      <pubDate>Wed, 25 Nov 2026 00:49:06 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 00:18:45 +0000</lastBuildDate>
     <item>
       <title>Lime juice and how to juice limes</title>
       <link>https://www.diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-juice-limes</link>
@@ -513,10 +506,10 @@
       <pubDate>Thu, 24 Dec 2026 00:26:36 +0000</pubDate>
     </item>
     <item>
-      <title>Tom &amp; Jerry (serves 6)</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/1971/tom-and-jerry-serves-6</link>
-      <description>Discover how to make a Tom and Jerry (serves 6) using Egg white, Egg yolk, Superfine/caster sugar (+ 7 more) in 8 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/1971/tom-and-jerry-serves-6</guid>
+      <title>The 12 cocktails of Christmas Day</title>
+      <link>https://www.diffordsguide.com/encyclopedia/1956/cocktails/the-12-cocktails-of-christmas-day</link>
+      <description>Christmas Day calls for 12 cocktail ideas, from Breakfast Martini and Espresso Martini to Negroni, Old-Fashioned and Midnight Stinger</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/1956/cocktails/the-12-cocktails-of-christmas-day</guid>
       <pubDate>Thu, 24 Dec 2026 18:50:00 +0000</pubDate>
     </item>
     <item>
@@ -527,11 +520,18 @@
       <pubDate>Thu, 24 Dec 2026 18:50:00 +0000</pubDate>
     </item>
     <item>
-      <title>The 12 cocktails of Christmas Day</title>
-      <link>https://www.diffordsguide.com/encyclopedia/1956/cocktails/the-12-cocktails-of-christmas-day</link>
-      <description>Christmas Day calls for 12 cocktail ideas, from Breakfast Martini and Espresso Martini to Negroni, Old-Fashioned and Midnight Stinger</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/1956/cocktails/the-12-cocktails-of-christmas-day</guid>
+      <title>Tom &amp; Jerry (serves 6)</title>
+      <link>https://www.diffordsguide.com/cocktails/recipe/1971/tom-and-jerry-serves-6</link>
+      <description>Discover how to make a Tom and Jerry (serves 6) using Egg white, Egg yolk, Superfine/caster sugar (+ 7 more) in 8 easy to follow steps</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/1971/tom-and-jerry-serves-6</guid>
       <pubDate>Thu, 24 Dec 2026 18:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Christmas Day</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/25</link>
+      <description>Today is, allegedly, Jesus birthday, the day he was born in the stable of Bethlehem, and a chance for families around the world to come together and…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/25</guid>
+      <pubDate>Fri, 25 Dec 2026 00:18:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
