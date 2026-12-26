@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:18:45 +0000</lastBuildDate>
-    <item>
-      <title>Lime juice and how to juice limes</title>
-      <link>https://www.diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-juice-limes</link>
-      <description>Freshly squeezed lime juice is a key cocktail ingredient, adding lively acidity, delicate citrus aromatics, and distinctive tartness. Its ability to balance sweetness...</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-juice-limes</guid>
-      <pubDate>Wed, 25 Nov 2026 00:49:06 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 26 Dec 2026 00:07:45 +0000</lastBuildDate>
     <item>
       <title>Densing</title>
       <link>https://www.diffordsguide.com/encyclopedia/4538/cocktails/densing</link>
@@ -532,6 +525,13 @@
       <description>Today is, allegedly, Jesus birthday, the day he was born in the stable of Bethlehem, and a chance for families around the world to come together and…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/25</guid>
       <pubDate>Fri, 25 Dec 2026 00:18:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Boxing Day</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/26</link>
+      <description>Depending on where youre from, today is St Stephens Day, Boxing Day, Wren Day, or just the day after Christmas</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/26</guid>
+      <pubDate>Sat, 26 Dec 2026 00:07:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
