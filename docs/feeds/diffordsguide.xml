@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:07:45 +0000</lastBuildDate>
-    <item>
-      <title>Densing</title>
-      <link>https://www.diffordsguide.com/encyclopedia/4538/cocktails/densing</link>
-      <description>Developed by Iain McPherson of Edinburghs Panda and Sons and unveiled in April 2026, densing is a technique to incorporate fats and oils into spirits, liqueurs...</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/encyclopedia/4538/cocktails/densing</guid>
-      <pubDate>Wed, 25 Nov 2026 00:49:06 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 27 Dec 2026 05:53:18 +0000</lastBuildDate>
     <item>
       <title>National Cake Day</title>
       <link>https://www.diffordsguide.com/on-this-day/november/26</link>
@@ -532,6 +525,13 @@
       <description>Depending on where youre from, today is St Stephens Day, Boxing Day, Wren Day, or just the day after Christmas</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/26</guid>
       <pubDate>Sat, 26 Dec 2026 00:07:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anniversary of London's Great Fog</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/27</link>
+      <description>On this day in 1813, a mysterious, thick fog smelling of coal tar blanketed London, cutting visibility so low that folk couldnt see across the…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/27</guid>
+      <pubDate>Sun, 27 Dec 2026 05:53:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
