@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:53:18 +0000</lastBuildDate>
-    <item>
-      <title>National Cake Day</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/26</link>
-      <description>In the words of Boris Johnson, My policy on cake is pro having it, and pro eating it - unless of course its your birthday, in Downing Street…</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/26</guid>
-      <pubDate>Thu, 26 Nov 2026 00:26:51 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 06:47:16 +0000</lastBuildDate>
     <item>
       <title>National Craft Jerky Day</title>
       <link>https://www.diffordsguide.com/on-this-day/november/27</link>
@@ -532,6 +525,13 @@
       <description>On this day in 1813, a mysterious, thick fog smelling of coal tar blanketed London, cutting visibility so low that folk couldnt see across the…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/27</guid>
       <pubDate>Sun, 27 Dec 2026 05:53:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Childermas</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/28</link>
+      <description>Today is Childermas, if you are an Anglo Christian, or Santos Inocentes, if you are a fun-loving Spaniard - the day when Herod supposedly massacred…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:47:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
