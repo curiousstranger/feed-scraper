@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:00:35 +0000</lastBuildDate>
-    <item>
-      <title>The aniversary of womens' first right to vote</title>
-      <link>https://www.diffordsguide.com/on-this-day/november/28</link>
-      <description>Even Saudi Arabia finally saw women vote for the first time in 2015, so now equal voting rights for men and women are the norm, its hard to imagine…</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/november/28</guid>
-      <pubDate>Sat, 28 Nov 2026 00:04:13 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 06:39:41 +0000</lastBuildDate>
     <item>
       <title>Espresso Diablo</title>
       <link>https://www.diffordsguide.com/cocktails/recipe/43384/espresso-diablo</link>
@@ -532,6 +525,13 @@
       <description>Not to be confused with the hugely popular social media app, Tick Tock Day is about ticking off your to-do list whilst time is ticking away towards…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/29</guid>
       <pubDate>Tue, 29 Dec 2026 03:00:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>International Bacon Day</title>
+      <link>https://www.diffordsguide.com/on-this-day/december/30</link>
+      <description>Perhaps not a celebration for vegetarians, vegans, Jews and Muslims, but for the rest of us, this is a day to enjoy everything from bacon butties to…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/december/30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:39:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
