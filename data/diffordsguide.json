@@ -104,14 +104,6 @@
       "title": "Red Pocket",
       "url": "https://www.diffordsguide.com/cocktails/recipe/43194/red-pocket"
     },
-    "https://www.diffordsguide.com/cocktails/recipe/43291/dorothy-gish": {
-      "category": null,
-      "first_seen": "2026-11-28T00:04:13.239594+00:00",
-      "published": null,
-      "summary": "Discover how to make a Dorothy Gish using Light gold rum 1-3yo, Apricot liqueur, Pineapple juice and Orange juice in just 5 easy to follow steps",
-      "title": "Dorothy Gish",
-      "url": "https://www.diffordsguide.com/cocktails/recipe/43291/dorothy-gish"
-    },
     "https://www.diffordsguide.com/cocktails/recipe/43413/havana": {
       "category": null,
       "first_seen": "2026-12-04T23:17:33.895215+00:00",
@@ -575,6 +567,14 @@
       "summary": "Tonight the world will be celebrating the New Year. In New York, its all about the ball drop; in Sydney, Hong Kong and London, fireworks rule; in\u2026",
       "title": "New Year's Eve",
       "url": "https://www.diffordsguide.com/on-this-day/december/31"
+    },
+    "https://www.diffordsguide.com/on-this-day/january/01": {
+      "category": null,
+      "first_seen": "2027-01-01T01:25:57.582812+00:00",
+      "published": null,
+      "summary": "If Auld Lang Syne left your throat dry? And dancing left your feet sore? And drinking left your head fuzzy? Then resist the temptation to curl up in\u2026",
+      "title": "New Year's Day",
+      "url": "https://www.diffordsguide.com/on-this-day/january/01"
     },
     "https://www.diffordsguide.com/on-this-day/november/29": {
       "category": null,
