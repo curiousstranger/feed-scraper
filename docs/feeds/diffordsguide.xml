@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:25:57 +0000</lastBuildDate>
-    <item>
-      <title>Red Pocket</title>
-      <link>https://www.diffordsguide.com/cocktails/recipe/43194/red-pocket</link>
-      <description>Discover how to make a Red Pocket using Gin, Orange Curaçao, Americano rosa, Lime juice and Sugar syrup rich (2:1) in 6 easy to follow steps</description>
-      <guid isPermaLink="false">https://www.diffordsguide.com/cocktails/recipe/43194/red-pocket</guid>
-      <pubDate>Sat, 28 Nov 2026 00:04:13 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 02 Jan 2027 06:34:12 +0000</lastBuildDate>
     <item>
       <title>Professor / Montserrat</title>
       <link>https://www.diffordsguide.com/cocktails/recipe/43191/professor-montserrat</link>
@@ -532,6 +525,13 @@
       <description>If Auld Lang Syne left your throat dry? And dancing left your feet sore? And drinking left your head fuzzy? Then resist the temptation to curl up in…</description>
       <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/january/01</guid>
       <pubDate>Fri, 01 Jan 2027 01:25:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Second Day of Hogmanay</title>
+      <link>https://www.diffordsguide.com/on-this-day/january/02</link>
+      <description>While the rest of Britain is beginning to return to normality after a seasonal binge, Scotland is still celebrating. Such are the celebrations for…</description>
+      <guid isPermaLink="false">https://www.diffordsguide.com/on-this-day/january/02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:34:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
